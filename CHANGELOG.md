@@ -1,6 +1,6 @@
 # 更新日志
 
-## [1.3.1-beta.1](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.0...v1.3.1-beta.1) (2026-11-24)
+## [1.3.1](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.0...v1.3.1) (2026-11-29)
 
 
 ### 杂项
