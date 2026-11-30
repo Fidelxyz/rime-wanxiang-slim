@@ -69,6 +69,7 @@ engine:
     - navigator
     - express_editor
     - lua_processor@*wanxiang.candidate_pinner*P  # 候选置顶
+    - lua_processor@*wanxiang.auto_user_dict_appender  # 自动造词
   segmentors:
     - ascii_segmentor
     - matcher
@@ -87,10 +88,9 @@ engine:
     - table_translator@custom_phrase
     - lua_translator@*wanxiang.english_translator
     - reverse_lookup_translator@wanxiang_reverse
+    - lua_translator@*wanxiang.user_dict_translator  # 使用自造词（user_dict_appender 前）
     - script_translator@user_dict_appender  # 手动造词
-    - lua_translator@*wanxiang.user_dict_translator  # 使用自造词
   filters:
-    - lua_filter@*wanxiang.auto_user_dict_appender  # 自动造词（candidate_code_recorder 前）
     - lua_filter@*wanxiang.candidate_code_recorder*F
     - lua_filter@*wanxiang.lookup_filter  # 反查 / 辅助筛选
     - lua_filter@*wanxiang.english_case_formatter  # 智能英文大小写

@@ -138,7 +138,7 @@ Ctrl+P 置顶当前候选，Ctrl+L 取消置顶。置顶记录写入独立的用
 
 ` `` ` 引导主动造词，引导符可输入在编码起始或末尾。造词模式下添加造词提示并移除整句候选。
 
-- `lua/wanxiang/user_dict_translator.lua`：在空自造词库时跳过检索，非空时保留原生拼写匹配与调频，仅输出用户词候选
+- `lua/wanxiang/user_dict_translator.lua`：在空自造词库时跳过检索，非空时保留原生拼写匹配，仅输出用户词候选；调频交由同词库的手动造词翻译器，上屏后可退格撤销
 - `lua/wanxiang/user_dict_appender.lua`：添加造词提示并过滤整句候选
 - `lua/wanxiang/key_binder.lua`：编码末尾输入 `` ` `` 时改写为开头的造词引导符
 - `schema.yaml`：`user_dict`、`user_dict_appender` 段，`recognizer/patterns/user_dict_appender`（Base 默认注释）

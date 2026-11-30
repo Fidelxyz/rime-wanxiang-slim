@@ -347,8 +347,8 @@ deploy:
     patch:
       candidate_type_marker/types/user_phrase: "[user_phrase]"
       engine/translators:
-        - script_translator@user_dict_appender
         - lua_translator@*wanxiang.user_dict_translator
+        - script_translator@user_dict_appender
     tests:
       # An empty user dictionary must not emit system candidates.
       - send: "ni'hao"
@@ -363,6 +363,17 @@ deploy:
         assert: eq(cand[1].text, "你好") and eq(cand[1].comment, "[user_phrase]")
       # A populated user dictionary must not emit unrelated system candidates.
       - send: "zhe'shi"
+        assert: "#cand == 0"
+
+  user-dict-translator-undo:
+    patch:
+      candidate_type_marker/types/user_phrase: "[user_phrase]"
+      engine/translators:
+        - lua_translator@*wanxiang.user_dict_translator
+        - script_translator@user_dict_appender
+    tests:
+      # Backspace right after the commit reverts the manually created user phrase.
+      - send: "``ni'hao{2}{BackSpace}ni'hao"
         assert: "#cand == 0"
 
   auto-user-dict:
