@@ -1,5 +1,14 @@
 # 更新日志
 
+## [1.3.2-beta.1](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.1...v1.3.2-beta.1) (2026-11-30)
+
+
+### 问题修复
+
+* **auto_user_dict_appender:** 按退格键时撤销自动造出的词组 ([6a90f10](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/6a90f10f55dd7365892502228d5ed2f23ee64a59))
+* **english_translator:** 不再学习已上屏的英文候选 ([8181297](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/81812979feab192842c0ca67f4cc4979b38cb24b))
+* **user_dict:** 按退格键时撤销手动造出的词组 ([b0b3675](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/b0b3675ff824e31ee1c85e0ad2b4c92f547ce9f0))
+
 ## [1.3.1](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.0...v1.3.1) (2026-11-29)
 
 
