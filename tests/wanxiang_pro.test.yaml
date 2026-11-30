@@ -378,6 +378,15 @@ deploy:
       - send: "ni'hao'shi'jie"
         assert: eq(cand[1].text, "你好世界") and eq(cand[1].comment, "[user_phrase]")
 
+  auto-user-dict-undo:
+    patch:
+      candidate_type_marker/types/user_phrase: "[user_phrase]"
+      candidate_type_marker/types/sentence: "[sentence]"
+    tests:
+      # Backspace right after the commit reverts the created user phrase.
+      - send: "ni'hao'shi'jie{5}{1}{BackSpace}ni'hao'shi'jie"
+        assert: eq(cand[1].text, "你好世界") and cand[1].comment ~= "[user_phrase]"
+
   direct-auxiliary-code:
     patch:
       speller/algebra:

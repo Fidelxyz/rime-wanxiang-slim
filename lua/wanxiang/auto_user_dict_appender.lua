@@ -2,7 +2,11 @@
 ---
 ---Dependencies:
 ---  filters:
----    - lua_filter@*utils.candidate_code_recorder*F
+---    - lua_filter@*wanxiang.candidate_code_recorder*F
+---
+---This filter (auto_user_dict_appender) must be placed before candidate_code_recorder in the filter list.
+---On commit, this filter needs the codes recorded in the previous round when the committed text was being typed,
+---while candidate_code_recorder clears them for the next round, so the codes must be read before being cleared.
 ---
 ---@author amzxyz
 ---@author Fidel Yin <fidel.yin@hotmail.com>
@@ -107,10 +111,10 @@ local function commit_handler(ctx, env)
     end
 end
 
-local P = {}
+local F = {}
 
 ---@param env Env
-function P.init(env)
+function F.init(env)
     local rime_config = env.engine.schema.config
     assert(rime_config)
     local context = env.engine.context
@@ -137,6 +141,10 @@ function P.init(env)
 
     if enabled then
         candidate_code_recorder.enable()
+        -- On commit, the multiple memories of a user dictionary commit its pending transaction and open a new one in
+        -- their creation order. Backspace right after the commit reverts only the last pending transaction.
+        -- Creating this memory at filter initialization after all translators, makes it the last created one, so that
+        -- Backspace reverts the created phrase.
         memory = Memory(env.engine, env.engine.schema, "user_dict_appender")
         commit_notifier = context.commit_notifier:connect(function(ctx)
             commit_handler(ctx, env)
@@ -154,7 +162,7 @@ function P.init(env)
 end
 
 ---@param env Env
-function P.fini(env)
+function F.fini(env)
     assert(env.auto_user_dict_appender_state)
     assert(env.auto_user_dict_appender_config)
 
@@ -170,8 +178,17 @@ function P.fini(env)
     env.auto_user_dict_appender_state = nil
 end
 
-function P.func(_, _)
-    return utils.RIME_PROCESS_RESULTS.kNoop
+---@param input Translation
+function F.func(input, _)
+    for cand in input:iter() do
+        yield(cand)
+    end
 end
 
-return P
+---@return boolean
+function F.tags_match(_, _)
+    ---The filter leaves candidates untouched, so skip it for every segment.
+    return false
+end
+
+return F
