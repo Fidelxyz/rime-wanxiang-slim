@@ -1,5 +1,12 @@
 # 更新日志
 
+## [1.3.2-beta.2](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.2-beta.1...v1.3.2-beta.2) (2026-12-01)
+
+
+### 杂项
+
+* **dicts:** Update dictionaries to v18.2.1 from upstream ([dc1e2da](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/dc1e2dae0954462267c55167dc54a67877339c72))
+
 ## [1.3.2-beta.1](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.1...v1.3.2-beta.1) (2026-11-30)
 
 
