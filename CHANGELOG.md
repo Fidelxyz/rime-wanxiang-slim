@@ -1,5 +1,20 @@
 # 更新日志
 
+## [1.3.2](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.1...v1.3.2) (2026-12-07)
+
+
+### 问题修复
+
+* **auto_user_dict_appender:** revert auto-created phrases on Backspace ([6a90f10](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/6a90f10f55dd7365892502228d5ed2f23ee64a59))
+* **english_translator:** stop learning committed English candidates ([8181297](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/81812979feab192842c0ca67f4cc4979b38cb24b))
+* **user_dict:** revert manually created phrases on Backspace ([b0b3675](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/b0b3675ff824e31ee1c85e0ad2b4c92f547ce9f0))
+
+
+### 杂项
+
+* **dicts:** Update dictionaries to v18.2.1 from upstream ([dc1e2da](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/dc1e2dae0954462267c55167dc54a67877339c72))
+* **dicts:** Update English dictionary to ESDB f7f278cd811efadb2439be5e514b7eacfe099444 ([a67e20d](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/a67e20da28dc5b9d1030fb5e37fc52ae9a455742))
+
 ## [1.3.2-beta.1](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.1...v1.3.2-beta.1) (2026-11-30)
 
 
