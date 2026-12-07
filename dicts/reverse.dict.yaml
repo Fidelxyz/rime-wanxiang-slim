@@ -1,11 +1,11 @@
 # Rime dictionary
 # encoding: utf-8
 #
-# Original file: https://github.com/amzxyz/rime-wanxiang/blob/v18.2.0/wanxiang_reverse.dict.yaml
+# Original file: https://github.com/amzxyz/rime-wanxiang/blob/v18.2.1/wanxiang_reverse.dict.yaml
 # Copyright (c) amzxyz, licensed under CC BY 4.0.
 ---
 name: reverse
-version: "18.2.0"
+version: "18.2.1"
 sort: by_weight
 ...
 是	yue'pi	6

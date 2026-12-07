@@ -4,7 +4,7 @@
 schema:
   schema_id: wanxiang
   name: 万象拼音精简版〔基础版 Base〕
-  version: "1.3.1"  # x-release-please-version
+  version: "1.3.2"  # x-release-please-version
   author:
     - amzxyz
     - Fidel Yin <fidel.yin@hotmail.com>
@@ -88,8 +88,8 @@ engine:
     - table_translator@custom_phrase
     - lua_translator@*wanxiang.english_translator
     - reverse_lookup_translator@wanxiang_reverse
+    - lua_translator@*wanxiang.user_dict_translator  # 使用自造词（user_dict_appender 前）
     - script_translator@user_dict_appender  # 手动造词
-    - lua_translator@*wanxiang.user_dict_translator  # 使用自造词
   filters:
     - lua_filter@*wanxiang.candidate_code_recorder*F
     - lua_filter@*wanxiang.lookup_filter  # 反查 / 辅助筛选
