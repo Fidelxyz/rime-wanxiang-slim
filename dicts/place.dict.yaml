@@ -1,11 +1,11 @@
 # Rime dictionary
 # encoding: utf-8
 #
-# Original file: https://github.com/amzxyz/rime-wanxiang/blob/v18.1.8/dicts/diming.dict.yaml
+# Original file: https://github.com/amzxyz/rime-wanxiang/blob/v18.2.1/dicts/diming.dict.yaml
 # Copyright (c) amzxyz, licensed under CC BY 4.0.
 ---
 name: place
-version: "18.1.8"
+version: "18.2.1"
 sort: by_weight
 ...
 阿坝	ā;bs bà;fm	10
@@ -13,6 +13,7 @@ sort: by_weight
 坝乡	bà;fm xiāng;xt	256
 巴宜	bā;cn yí;pe	229
 保德	bǎo;wk dé;tf	120
+包集	bāo;qn jí;wy	492
 堡镇	bǎo;wk zhèn;qf	303
 宾县	bīn;pr xiàn;eg	614
 蔡村	cài;aw cūn;sf	518
@@ -29,7 +30,7 @@ sort: by_weight
 曹营	cáo;gm yíng;ap	429
 曹州	cáo;gm zhōu;yt	91
 曹庄	cáo;gm zhuāng;yf	13
-茶镇	chá;aw zhèn;qf	155
+茶镇	chá;aw zhèn;qf	125
 长白	cháng;ta bái;rr	658
 长丰	cháng;ta fēng;dh	378
 长阳	cháng;ta yáng;bj	637
@@ -146,6 +147,7 @@ sort: by_weight
 后龙	hòu;rg lóng;dx	6203
 侯镇	hóu;wn zhèn;qf	127
 厚镇	hòu;dj zhèn;qf	97
+湖沟	hú;id gōu;iq	42
 鄠邑	hù;ff yì;kc	92
 华安	huá;wx ān;pv	593
 华埠	huá;wx bù;fw	293
@@ -206,6 +208,7 @@ sort: by_weight
 霍州	huò;fw zhōu;yt	654
 吉县	jí;fk xiàn;eg	60
 吉镇	jí;fk zhèn;qf	87
+茄萣	jiā;al dìng;ap	693
 郏县	jiá;gu xiàn;eg	145
 佳县	jiā;wf xiàn;eg	115
 贾镇	jiǎ;sm zhèn;qf	89
@@ -477,7 +480,6 @@ sort: by_weight
 乔山	qiáo;td shān;mm	68
 乔司	qiáo;td sī;ng	270
 乔庄	qiáo;td zhuāng;yf	209
-茄萣	qié;al dìng;ap	693
 秦安	qín;dw ān;pv	22
 秦巴	qín;dw bā;cn	283
 秦城	qín;dw chéng;fd	16
@@ -10067,6 +10069,7 @@ sort: by_weight
 贾得乡	jiǎ;sm dé;tj xiāng;xt	565
 家地乡	jiā;pe dì;fb xiāng;xt	10
 嘉定区	jiā;fk dìng;pg qū;aq	248
+茄萣区	jiā;al dìng;ap qū;aq	10
 嘉定县	jiā;fk dìng;pg xiàn;eg	180
 嘉定镇	jiā;fk dìng;pg zhèn;qf	10
 加定镇	jiā;lk dìng;pg zhèn;qf	10
@@ -16427,7 +16430,7 @@ sort: by_weight
 内坑镇	nèi;mw kēng;fy zhèn;qf	10
 内良乡	nèi;mw liáng;yv xiāng;xt	10
 内门区	nèi;mw mén;uy qū;aq	570
-内蒙古	nèi;mw méng;ap gǔ;dg	720
+内蒙古	nèi;mw měng;ap gǔ;dg	720
 内丘县	nèi;mw qiū;rg xiàn;eg	178
 内邱县	nèi;mw qiū;rg xiàn;eg	84
 内丘镇	nèi;mw qiū;rg zhèn;qf	10
@@ -17737,7 +17740,6 @@ sort: by_weight
 乔梓乡	qiáo;td zǐ;su xiāng;xt	10
 桥梓镇	qiáo;st zǐ;su zhèn;qf	10
 癿藏镇	qié;rn cáng;ad zhèn;qf	10
-茄萣区	qié;al dìng;ap qū;aq	10
 切吉乡	qiè;av jí;fk xiāng;xt	10
 伽蓝寺	qié;wl lán;aj sì;ff	16
 郄马镇	qiè;qd mǎ;cn zhèn;qf	10
@@ -23008,9 +23010,9 @@ sort: by_weight
 五和镇	wǔ;gg hé;tk zhèn;qf	10
 五合镇	wǔ;gg hé;wg zhèn;qf	10
 五横乡	wǔ;gg héng;sa xiāng;xt	10
-武侯祠	wǔ;ga hòu;wn cí;py	486
-武侯区	wǔ;ga hòu;wn qū;aq	242
-武侯镇	wǔ;ga hòu;wn zhèn;qf	10
+武侯祠	wǔ;ga hóu;wn cí;py	486
+武侯区	wǔ;ga hóu;wn qū;aq	242
+武侯镇	wǔ;ga hóu;wn zhèn;qf	10
 芜湖市	wú;af hú;id shì;ym	72
 芜湖县	wú;af hú;id xiàn;eg	192
 五户乡	wǔ;gg hù;yn xiāng;xt	10
@@ -33515,7 +33517,7 @@ sort: by_weight
 成都社区	chéng;dn dū;ft shè;py qū;aq	346
 成都双流	chéng;dn dū;ft shuāng;cc liú;iy	10
 成都温江	chéng;dn dū;ft wēn;ij jiāng;ia	10
-成都武侯	chéng;dn dū;ft wǔ;ga hòu;wn	10
+成都武侯	chéng;dn dū;ft wǔ;ga hóu;wn	10
 成都西站	chéng;dn dū;ft xī;sg zhàn;uh	13
 成都新都	chéng;dn dū;ft xīn;us dū;ft	10
 成都新津	chéng;dn dū;ft xīn;us jīn;iv	10
@@ -34447,6 +34449,7 @@ sort: by_weight
 大昌汗镇	dà;dd chāng;jj hàn;if zhèn;qf	10
 大厂街道	dà;dd chǎng;dg jiē;tf dào;ut	10
 大厂三村	dà;dd chǎng;dg sān;dg cūn;sf	10
+大长山岛	dà;dd cháng;ta shān;mm dǎo;qy	436
 大长亭村	dà;dd cháng;ta tíng;yp cūn;sf	10
 大长屯站	dà;dd cháng;ta tún;gb zhàn;uh	99
 大朝阳村	dà;dd cháo;fj yáng;bj cūn;sf	10
@@ -39025,7 +39028,7 @@ sort: by_weight
 佛头寺村	fó;wx tóu;ud sì;ff cūn;sf	10
 佛新社区	fó;wx xīn;us shè;py qū;aq	4
 佛岩山站	fó;wx yán;md shān;mm zhàn;uh	76
-佛爷洞乡	fó;wx yé;wq dòng;im xiāng;xt	10
+佛爷洞乡	fó;wx ye;wq dòng;im xiāng;xt	10
 佛峪口村	fó;wx yù;mw kǒu;kk cūn;sf	10
 佛仔格村	fó;wx zǎi;wb gé;st cūn;sf	10
 佛庄寺村	fó;wx zhuāng;yf sì;ff cūn;sf	10
@@ -40091,6 +40094,7 @@ sort: by_weight
 高雄冈山	gāo;ym xióng;dc gāng;mq shān;mm	10
 高雄鼓山	gāo;ym xióng;dc gǔ;fk shān;mm	10
 高雄湖内	gāo;ym xióng;dc hú;id nèi;mw	10
+高雄茄萣	gāo;ym xióng;dc jiā;al dìng;ap	10
 高雄甲仙	gāo;ym xióng;dc jiǎ;lh xiān;wm	10
 高雄林园	gāo;ym xióng;dc lín;ss yuán;lf	10
 高雄苓雅	gāo;ym xióng;dc líng;aw yǎ;ah	10
@@ -40107,7 +40111,6 @@ sort: by_weight
 高雄前金	gāo;ym xióng;dc qián;ue jīn;qq	10
 高雄前镇	gāo;ym xióng;dc qián;ue zhèn;qf	10
 高雄桥头	gāo;ym xióng;dc qiáo;st tóu;ud	10
-高雄茄萣	gāo;ym xióng;dc qié;al dìng;ap	10
 高雄仁武	gāo;ym xióng;dc rén;wf wǔ;ga	10
 高雄三民	gāo;ym xióng;dc sān;dg mín;na	10
 高雄杉林	gāo;ym xióng;dc shān;se lín;ss	10
@@ -41284,7 +41287,7 @@ sort: by_weight
 锅厂坪村	guō;qk chǎng;dg píng;fg cūn;sf	10
 郭城驿镇	guō;yb chéng;fd yì;cc zhèn;qf	10
 国瓷街道	guó;lg cí;uq jiē;tf dào;ut	10
-过当涂县	guò;fp dāng;iv tú;iw xiàn;eg	10
+过当涂县	guò;fp dàng;iv tú;iw xiàn;eg	10
 国道旁村	guó;lg dào;ut páng;up cūn;sf	10
 郭店街道	guō;yb diàn;yh jiē;tf dào;ut	10
 郭店屯乡	guō;yb diàn;yh tún;gb xiāng;xt	10
@@ -43387,7 +43390,7 @@ sort: by_weight
 后王家庄	hòu;rg wáng;gg jiā;pe zhuāng;yf	10
 后王楼村	hòu;rg wáng;gg lóu;so cūn;sf	10
 后王桥村	hòu;rg wáng;gg qiáo;st cūn;sf	10
-侯王庄村	hòu;wn wáng;gg zhuāng;yf cūn;sf	10
+侯王庄村	hóu;wn wáng;gg zhuāng;yf cūn;sf	10
 后苇沟村	hòu;rg wěi;af gōu;iq cūn;sf	10
 后溪新村	hòu;rg xī;ie xīn;us cūn;sf	10
 后夏公庄	hòu;rg xià;dh gōng;wc zhuāng;yf	10
@@ -52966,7 +52969,7 @@ sort: by_weight
 莫尔道嘎	mò;aj ěr;qi dào;ut gā;kd	110
 墨尔多山	mò;lf ěr;qi duō;qq shān;mm	306
 莫尔寨村	mò;aj ěr;qi zhài;pf cūn;sf	10
-磨房沟镇	mó;ys fáng;yn gōu;iq zhèn;qf	10
+磨房沟镇	mò;ys fáng;yn gōu;iq zhèn;qf	10
 魔方小站	mó;ys fāng;yy xiǎo;ih zhàn;uh	266
 魔方小镇	mó;ys fāng;yy xiǎo;ih zhèn;qf	10
 莫弗特县	mò;aj fú;xj tè;tr xiàn;eg	10
@@ -53823,7 +53826,7 @@ sort: by_weight
 南苗庄村	nán;fm miáo;al zhuāng;yf cūn;sf	10
 南明街道	nán;fm míng;je jiē;tf dào;ut	10
 南明阳村	nán;fm míng;je yáng;bj cūn;sf	10
-南磨房乡	nán;fm mó;ys fáng;yn xiāng;xt	10
+南磨房乡	nán;fm mò;ys fáng;yn xiāng;xt	10
 南木达乡	nán;fm mù;ss dá;dp xiāng;xt	10
 南木达镇	nán;fm mù;ss dá;dp zhèn;qf	10
 楠木渡镇	nán;sf mù;ss dù;iy zhèn;qf	10
@@ -62012,7 +62015,6 @@ sort: by_weight
 台北中山	tái;ck běi;ux zhōng;kh shān;mm	10
 台北中正	tái;ck běi;ux zhōng;kh zhèng;gh	10
 太本站镇	tài;dy běn;sg zhàn;uh zhèn;qf	10
-大长山岛	tài;dd cháng;ta shān;mm dǎo;qy	436
 台城街道	tái;ck chéng;fd jiē;tf dào;ut	10
 太春沟村	tài;dy chūn;dw gōu;iq cūn;sf	10
 泰达街道	tài;dw dá;dp jiē;tf dào;ut	10
@@ -65388,9 +65390,9 @@ sort: by_weight
 无合表县	wú;fq hé;wg biǎo;ge xiàn;eg	10
 五河新村	wǔ;gg hé;is xīn;us cūn;sf	10
 无何有乡	wú;fq hé;ws yǒu;de xiāng;xt	10
-武侯祠站	wǔ;ga hòu;wn cí;py zhàn;uh	153
-武侯街道	wǔ;ga hòu;wn jiē;tf dào;ut	10
-武侯山庄	wǔ;ga hòu;wn shān;mm zhuāng;yf	10
+武侯祠站	wǔ;ga hóu;wn cí;py zhàn;uh	153
+武侯街道	wǔ;ga hóu;wn jiē;tf dào;ut	10
+武侯山庄	wǔ;ga hóu;wn shān;mm zhuāng;yf	10
 芜湖繁昌	wú;af hú;id fán;tx chāng;jj	10
 武湖街道	wǔ;ga hú;id jiē;tf dào;ut	10
 芜湖镜湖	wú;af hú;id jìng;qu hú;id	10
@@ -76373,7 +76375,6 @@ sort: by_weight
 宗关街道	zōng;pf guān;ud jiē;tf dào;ut	10
 总管堂村	zǒng;uk guǎn;tp táng;ip cūn;sf	10
 宗汉街道	zōng;pf hàn;ic jiē;tf dào;ut	10
-综合公园	zōng;xp hé;wg gōng;wc yuán;lf	450
 宗家埠村	zōng;pf jiā;pe bù;fw cūn;sf	10
 宗家店村	zōng;pf jiā;pe diàn;yh cūn;sf	10
 宗家荒村	zōng;pf jiā;pe huāng;ay cūn;sf	10
@@ -76410,11 +76411,9 @@ sort: by_weight
 走马驿镇	zǒu;fh mǎ;cn yì;cc zhèn;qf	10
 走马庄村	zǒu;fh mǎ;cn zhuāng;yf cūn;sf	10
 邹石滩村	zōu;qv shí;dg tān;ic cūn;sf	10
-走乡随乡	zǒu;fh xiāng;xt suí;bd xiāng;xt	10
 邹寨子村	zōu;qv zhài;pf zi;bb cūn;sf	10
 邹杖子村	zōu;qv zhàng;sd zi;bb cūn;sf	10
 祖庵街道	zǔ;py ān;yd jiē;tf dào;ut	10
-足不出村	zú;kh bù;gi chū;bm cūn;sf	10
 祖家岭村	zǔ;py jiā;pe lǐng;mw cūn;sf	10
 祖家院村	zǔ;py jiā;pe yuàn;bp cūn;sf	10
 足粮沟村	zú;kh liáng;oy gōu;iq cūn;sf	10
@@ -76427,9 +76426,7 @@ sort: by_weight
 祖营坞村	zǔ;py yíng;ap wù;fq cūn;sf	10
 祖元福村	zǔ;py yuán;fq fú;py cūn;sf	10
 钻石山站	zuàn;qh shí;dg shān;mm zhàn;uh	603
-钻死胡同	zuān;qh sǐ;gq hú;de tòng;mg	238
 钻天咀村	zuān;qh tiān;gd jǔ;ke cūn;sf	10
-最大的镇	zuì;jb dà;dd de;rq zhèn;qf	10
 醉观公园	zuì;sg guān;cm gōng;wc yuán;lf	256
 最良新村	zuì;jb liáng;yv xīn;us cūn;sf	10
 醉石山庄	zuì;sg shí;dg shān;mm zhuāng;yf	10
@@ -77245,6 +77242,7 @@ sort: by_weight
 达布达尔乡	dá;dp bù;dm dá;dp ěr;qi xiāng;xt	10
 大埠桥街道	dà;dd bù;fw qiáo;st jiē;tf dào;ut	10
 大才回族乡	dà;dd cái;ft huí;lk zú;yt xiāng;xt	10
+大长山岛镇	dà;dd cháng;ta shān;mm dǎo;qy zhèn;qf	10
 大朝山东镇	dà;dd cháo;fj shān;mm dōng;ai zhèn;qf	10
 大朝山西镇	dà;dd cháo;fj shān;mm xī;sg zhèn;qf	10
 达达木图镇	dá;dp dá;dp mù;ss tú;lt zhèn;qf	10
@@ -79634,7 +79632,7 @@ sort: by_weight
 南马路街道	nán;fm mǎ;cn lù;kh jiē;tf dào;ut	10
 南门外街道	nán;fm mén;uy wài;qh jiē;tf dào;ut	10
 南明山街道	nán;fm míng;je shān;mm jiē;tf dào;ut	10
-南磨房地区	nán;fm mó;ys fáng;yn dì;fb qū;aq	10
+南磨房地区	nán;fm mò;ys fáng;yn dì;fb qū;aq	10
 南宁宾阳县	nán;fm níng;ps bīn;pr yáng;bj xiàn;eg	10
 南宁隆安县	nán;fm níng;ps lóng;bt ān;pv xiàn;eg	10
 南宁马山县	nán;fm níng;ps mǎ;cn shān;mm xiàn;eg	10
@@ -79682,13 +79680,13 @@ sort: by_weight
 脑木更苏木	nǎo;ey mù;ss gèng;gj sū;al mù;ss	10
 内江威远县	nèi;mw jiāng;ia wēi;dg yuǎn;fq xiàn;eg	10
 内江资中县	nèi;mw jiāng;ia zī;uq zhōng;kh xiàn;eg	10
-内蒙古包头	nèi;mw méng;ap gǔ;dg bāo;qn tóu;ud	10
-内蒙古赤峰	nèi;mw méng;ap gǔ;dg chì;fo fēng;mt	10
-内蒙古街道	nèi;mw méng;ap gǔ;dg jiē;tf dào;ut	10
-内蒙古通辽	nèi;mw méng;ap gǔ;dg tōng;ce liáo;bp	10
-内蒙古武川	nèi;mw méng;ap gǔ;dg wǔ;ga chuān;kt	10
-内蒙古乌海	nèi;mw méng;ap gǔ;dg wū;qn hǎi;it	10
-内蒙古乡镇	nèi;mw méng;ap gǔ;dg xiāng;xt zhèn;qf	10
+内蒙古包头	nèi;mw měng;ap gǔ;dg bāo;qn tóu;ud	10
+内蒙古赤峰	nèi;mw měng;ap gǔ;dg chì;fo fēng;mt	10
+内蒙古街道	nèi;mw měng;ap gǔ;dg jiē;tf dào;ut	10
+内蒙古通辽	nèi;mw měng;ap gǔ;dg tōng;ce liáo;bp	10
+内蒙古武川	nèi;mw měng;ap gǔ;dg wǔ;ga chuān;kt	10
+内蒙古乌海	nèi;mw měng;ap gǔ;dg wū;qn hǎi;it	10
+内蒙古乡镇	nèi;mw měng;ap gǔ;dg xiāng;xt zhèn;qf	10
 能科德千寺	néng;ce kē;tu dé;tf qiān;tf sì;ff	10
 腻脚彝族乡	nì;ea jiǎo;ef yí;xg zú;yt xiāng;xt	10
 尼科巴群岛	ní;nx kē;tu bā;cn qún;vt dǎo;qy	10
@@ -80686,7 +80684,6 @@ sort: by_weight
 泰安宁阳县	tài;dw ān;pv níng;ps yáng;bj xiàn;eg	10
 太白园街道	tài;dy bái;rr yuán;lf jiē;tf dào;ut	10
 太保庄街道	tài;dy bǎo;wk zhuāng;yf jiē;tf dào;ut	10
-大长山岛镇	tài;dd cháng;ta shān;mm dǎo;qy zhèn;qf	10
 太慈桥街道	tài;dy cí;ux qiáo;st jiē;tf dào;ut	10
 太昊路街道	tài;dy hào;jg lù;kh jiē;tf dào;ut	10
 太和桥街道	tài;dy hé;tk qiáo;st jiē;tf dào;ut	10
@@ -82845,7 +82842,7 @@ sort: by_weight
 成都市双流区	chéng;dn dū;ft shì;ym shuāng;cc liú;iy qū;aq	10
 成都市双流县	chéng;dn dū;ft shì;ym shuāng;cc liú;iy xiàn;eg	89
 成都市温江区	chéng;dn dū;ft shì;ym wēn;ij jiāng;ia qū;aq	10
-成都市武侯区	chéng;dn dū;ft shì;ym wǔ;ga hòu;wn qū;aq	10
+成都市武侯区	chéng;dn dū;ft shì;ym wǔ;ga hóu;wn qū;aq	10
 成都市新都区	chéng;dn dū;ft shì;ym xīn;us dū;ft qū;aq	10
 成都市新津区	chéng;dn dū;ft shì;ym xīn;us jīn;iv qū;aq	10
 城郊森林公园	chéng;fd jiāo;uq sēn;ss lín;ss gōng;wc yuán;lf	10
@@ -83276,6 +83273,7 @@ sort: by_weight
 高雄市冈山区	gāo;ym xióng;dc shì;ym gāng;mq shān;mm qū;aq	10
 高雄市鼓山区	gāo;ym xióng;dc shì;ym gǔ;fk shān;mm qū;aq	10
 高雄市湖内区	gāo;ym xióng;dc shì;ym hú;id nèi;mw qū;aq	10
+高雄市茄萣区	gāo;ym xióng;dc shì;ym jiā;al dìng;ap qū;aq	10
 高雄市甲仙区	gāo;ym xióng;dc shì;ym jiǎ;lh xiān;wm qū;aq	10
 高雄市林园区	gāo;ym xióng;dc shì;ym lín;ss yuán;lf qū;aq	10
 高雄市苓雅区	gāo;ym xióng;dc shì;ym líng;aw yǎ;ah qū;aq	10
@@ -83292,7 +83290,6 @@ sort: by_weight
 高雄市前金区	gāo;ym xióng;dc shì;ym qián;ue jīn;qq qū;aq	10
 高雄市前镇区	gāo;ym xióng;dc shì;ym qián;ue zhèn;qf qū;aq	10
 高雄市桥头区	gāo;ym xióng;dc shì;ym qiáo;st tóu;ud qū;aq	10
-高雄市茄萣区	gāo;ym xióng;dc shì;ym qié;al dìng;ap qū;aq	10
 高雄市仁武区	gāo;ym xióng;dc shì;ym rén;wf wǔ;ga qū;aq	10
 高雄市三民区	gāo;ym xióng;dc shì;ym sān;dg mín;na qū;aq	10
 高雄市杉林区	gāo;ym xióng;dc shì;ym shān;se lín;ss qū;aq	10
@@ -84663,13 +84660,13 @@ sort: by_weight
 内江市市中区	nèi;mw jiāng;ia shì;ym shì;ym zhōng;kh qū;aq	10
 内江市威远县	nèi;mw jiāng;ia shì;ym wēi;dg yuǎn;fq xiàn;eg	10
 内江市资中县	nèi;mw jiāng;ia shì;ym zī;uq zhōng;kh xiàn;eg	10
-内蒙古包头市	nèi;mw méng;ap gǔ;dg bāo;qn tóu;ud shì;ym	10
-内蒙古赤峰市	nèi;mw méng;ap gǔ;dg chì;fo fēng;mt shì;ym	10
-内蒙古鄂托克	nèi;mw méng;ap gǔ;dg è;kk tuō;rt kè;dq	10
-内蒙古通辽市	nèi;mw méng;ap gǔ;dg tōng;ce liáo;bp shì;ym	10
-内蒙古乌海市	nèi;mw méng;ap gǔ;dg wū;qn hǎi;it shì;ym	10
-内蒙古兴安盟	nèi;mw méng;ap gǔ;dg xīng;iw ān;pv méng;je	10
-内蒙古自治区	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq	10
+内蒙古包头市	nèi;mw měng;ap gǔ;dg bāo;qn tóu;ud shì;ym	10
+内蒙古赤峰市	nèi;mw měng;ap gǔ;dg chì;fo fēng;mt shì;ym	10
+内蒙古鄂托克	nèi;mw měng;ap gǔ;dg è;kk tuō;rt kè;dq	10
+内蒙古通辽市	nèi;mw měng;ap gǔ;dg tōng;ce liáo;bp shì;ym	10
+内蒙古乌海市	nèi;mw měng;ap gǔ;dg wū;qn hǎi;it shì;ym	10
+内蒙古兴安盟	nèi;mw měng;ap gǔ;dg xīng;iw ān;pv méng;je	10
+内蒙古自治区	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq	10
 内蒙呼和浩特	nèi;mw méng;ap hū;kt hé;tk hào;it tè;tr	10
 年丰朝鲜族乡	nián;rh fēng;dh cháo;fj xiǎn;qg zú;yt xiāng;xt	10
 鸟洞国家公园	niǎo;qy dòng;im guó;lg jiā;pe gōng;wc yuán;lf	10
@@ -87341,7 +87338,7 @@ sort: by_weight
 南平市武夷山市	nán;fm píng;gu shì;ym wǔ;ga yí;gx shān;mm shì;ym	10
 南山华侨茶果场	nán;fm shān;mm huá;wx qiáo;wt chá;aw guǒ;js chǎng;fn	10
 南伊珞巴民族乡	nán;fm yī;wv luò;gt bā;cn mín;na zú;yt xiāng;xt	10
-内蒙古呼和浩特	nèi;mw méng;ap gǔ;dg hū;kt hé;tk hào;it tè;tr	10
+内蒙古呼和浩特	nèi;mw měng;ap gǔ;dg hū;kt hé;tk hào;it tè;tr	10
 宁城县铁东街道	níng;ps chéng;fd xiàn;eg tiě;qr dōng;ai jiē;tf dào;ut	10
 宁城县铁西街道	níng;ps chéng;fd xiàn;eg tiě;qr xī;sg jiē;tf dào;ut	10
 宁城县温泉街道	níng;ps chéng;fd xiàn;eg wēn;ij quán;ri jiē;tf dào;ut	10
@@ -88118,7 +88115,7 @@ sort: by_weight
 唐山市汉沽管理区	táng;yv shān;mm shì;ym hàn;ic gū;id guǎn;tp lǐ;gj qū;aq	10
 天乐社区服务中心	tiān;gd lè;qi shè;py qū;aq fú;eb wù;tl zhōng;kh xīn;ny	10
 天桥土家族苗族乡	tiān;gd qiáo;st tǔ;ff jiā;pe zú;yt miáo;al zú;yt xiāng;xt	10
-通红甸彝族苗族乡	tòng;ce hóng;xa diān;ql yí;xg zú;yt miáo;al zú;yt xiāng;xt	10
+通红甸彝族苗族乡	tōng;ce hóng;xa diān;ql yí;xg zú;yt miáo;al zú;yt xiāng;xt	10
 通辽市霍林郭勒市	tōng;ce liáo;bp shì;ym huò;fw lín;ss guō;yb lè;af shì;ym	10
 吐鲁番市托克逊县	tǔ;kf lǔ;qg fān;to shì;ym tuō;rt kè;dq xùn;bi xiàn;eg	10
 图木舒克市五家渠	tú;lt mù;ss shū;wf kè;dq shì;ym wǔ;gg jiā;pe qú;ia	10
@@ -88395,12 +88392,12 @@ sort: by_weight
 南通市海门区种羊场	nán;fm tōng;ce shì;ym hǎi;it mén;uy qū;aq zhǒng;tk yáng;ud chǎng;fn	10
 南通苏通科技产业园	nán;fm tōng;ce sū;al tōng;ce kē;tu jì;rf chǎn;ut yè;og yuán;lf	10
 南阳高新区张衡街道	nán;fm yáng;bj gāo;ym xīn;us qū;aq zhāng;xt héng;tq jiē;tf dào;ut	10
-内蒙古和林格尔新区	nèi;mw méng;ap gǔ;dg hé;tk lín;ss gé;st ěr;qi xīn;us qū;aq	10
-内蒙古自治区包头市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq bāo;qn tóu;ud shì;ym	10
-内蒙古自治区赤峰市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq chì;fo fēng;mt shì;ym	10
-内蒙古自治区通辽市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq tōng;ce liáo;bp shì;ym	10
-内蒙古自治区乌海市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq wū;qn hǎi;it shì;ym	10
-内蒙古自治区兴安盟	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq xīng;iw ān;pv méng;je	10
+内蒙古和林格尔新区	nèi;mw měng;ap gǔ;dg hé;tk lín;ss gé;st ěr;qi xīn;us qū;aq	10
+内蒙古自治区包头市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq bāo;qn tóu;ud shì;ym	10
+内蒙古自治区赤峰市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq chì;fo fēng;mt shì;ym	10
+内蒙古自治区通辽市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq tōng;ce liáo;bp shì;ym	10
+内蒙古自治区乌海市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq wū;qn hǎi;it shì;ym	10
+内蒙古自治区兴安盟	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq xīng;iw ān;pv méng;je	10
 牛河林业开发管理区	niú;rh hé;is lín;ss yè;og kāi;ga fā;nt guǎn;tp lǐ;gj qū;aq	10
 坪地场仡佬族侗族乡	píng;fg dì;fb chǎng;fn gē;wt lǎo;wf zú;yt dòng;wm zú;yt xiāng;xt	10
 平顺经济技术开发区	píng;gu shùn;kd jīng;xc jì;iy jì;rf shù;sy kāi;ga fā;nt qū;aq	10
@@ -88791,7 +88788,7 @@ sort: by_weight
 南阳高新区百里奚街道	nán;fm yáng;bj gāo;ym xīn;us qū;aq bǎi;dj lǐ;jf xī;ex jiē;tf dào;ut	10
 南阳市黄牛良种繁育场	nán;fm yáng;bj shì;ym huáng;am niú;rh liáng;yv zhǒng;tk fán;tx yù;yc chǎng;fn	10
 垴阿巴提塔吉克民族乡	nǎo;fy ā;bs bā;cn tí;rj tǎ;fa jí;fk kè;dq mín;na zú;yt xiāng;xt	10
-内蒙古自治区阿拉善盟	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq ā;bs lā;ru shàn;ud méng;je	10
+内蒙古自治区阿拉善盟	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq ā;bs lā;ru shàn;ud méng;je	10
 宁洱哈尼族彝族自治县	níng;ps ěr;ib hā;kw ní;nx zú;yt yí;xg zú;yt zì;th zhì;ic xiàn;eg	10
 宁夏回族自治区固原市	níng;ps xià;dh huí;lk zú;yt zì;th zhì;ic qū;aq gù;ld yuán;dr shì;ym	10
 宁夏回族自治区吴忠市	níng;ps xià;dh huí;lk zú;yt zì;th zhì;ic qū;aq wú;kg zhōng;kh shì;ym	10
@@ -89002,13 +88999,13 @@ sort: by_weight
 南通市海门区永隆沙农场	nán;fm tōng;ce shì;ym hǎi;it mén;uy qū;aq yǒng;yn lóng;bt shā;ii nóng;pe chǎng;fn	10
 南阳高新技术产业开发区	nán;fm yáng;bj gāo;ym xīn;us jì;rf shù;sy chǎn;ut yè;og kāi;ga fā;nt qū;aq	10
 南阳市城乡一体化示范区	nán;fm yáng;bj shì;ym chéng;fd xiāng;xt yì;gg tǐ;ws huà;wx shì;fi fàn;ai qū;aq	10
-内蒙古自治区巴彦淖尔市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq bā;cn yàn;ut nào;ih ěr;qi shì;ym	10
-内蒙古自治区鄂尔多斯市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq è;kk ěr;qi duō;qq sī;ad shì;ym	10
-内蒙古自治区呼和浩特市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq hū;kt hé;tk hào;it tè;tr shì;ym	10
-内蒙古自治区呼伦贝尔市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq hū;kt lún;ww bèi;mh ěr;qi shì;ym	10
-内蒙古自治区乌兰察布市	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq wū;qn lán;uf chá;pw bù;dm shì;ym	10
-内蒙古自治区五一种畜场	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq wǔ;gg yī;gg zhǒng;tk chù;yx chǎng;fn	10
-内蒙古自治区锡林郭勒盟	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq xī;qj lín;ss guō;yb lè;af méng;je	10
+内蒙古自治区巴彦淖尔市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq bā;cn yàn;ut nào;ih ěr;qi shì;ym	10
+内蒙古自治区鄂尔多斯市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq è;kk ěr;qi duō;qq sī;ad shì;ym	10
+内蒙古自治区呼和浩特市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq hū;kt hé;tk hào;it tè;tr shì;ym	10
+内蒙古自治区呼伦贝尔市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq hū;kt lún;ww bèi;mh ěr;qi shì;ym	10
+内蒙古自治区乌兰察布市	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq wū;qn lán;uf chá;pw bù;dm shì;ym	10
+内蒙古自治区五一种畜场	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq wǔ;gg yī;gg zhǒng;tk chù;yx chǎng;fn	10
+内蒙古自治区锡林郭勒盟	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq xī;qj lín;ss guō;yb lè;af méng;je	10
 宁夏回族自治区石嘴山市	níng;ps xià;dh huí;lk zú;yt zì;th zhì;ic qū;aq shí;dg zuǐ;kh shān;mm shì;ym	10
 怒江傈僳族自治州福贡县	nù;vc jiāng;ia lì;ws sù;ws zú;yt zì;th zhì;ic zhōu;yt fú;py gòng;am xiàn;eg	10
 怒江傈僳族自治州泸水市	nù;vc jiāng;ia lì;ws sù;ws zú;yt zì;th zhì;ic zhōu;yt lú;ih shuǐ;ii shì;ym	10
@@ -89312,8 +89309,8 @@ sort: by_weight
 南通市海门区经济技术开发区	nán;fm tōng;ce shì;ym hǎi;it mén;uy qū;aq jīng;xc jì;iy jì;rf shù;sy kāi;ga fā;nt qū;aq	10
 南通市海门区长江芦荡养殖场	nán;fm tōng;ce shì;ym hǎi;it mén;uy qū;aq zhǎng;ta jiāng;ia lú;ay dàng;ai yǎng;ud zhí;gq chǎng;fn	10
 南通市经济技术开发区老洪港	nán;fm tōng;ce shì;ym jīng;xc jì;iy jì;rf shù;sy kāi;ga fā;nt qū;aq lǎo;ft hóng;ia gǎng;ia	10
-内蒙古赤峰商贸服务物流园区	nèi;mw méng;ap gǔ;dg chì;fo fēng;mt shāng;um mào;qy fú;eb wù;tl wù;tr liú;iy yuán;lf qū;aq	10
-内蒙古自治区国营杜尔基农场	nèi;mw méng;ap gǔ;dg zì;th zhì;ic qū;aq guó;lg yíng;ap dù;sf ěr;qi jī;ad nóng;pe chǎng;fn	10
+内蒙古赤峰商贸服务物流园区	nèi;mw měng;ap gǔ;dg chì;fo fēng;mt shāng;um mào;qy fú;eb wù;tl wù;tr liú;iy yuán;lf qū;aq	10
+内蒙古自治区国营杜尔基农场	nèi;mw měng;ap gǔ;dg zì;th zhì;ic qū;aq guó;lg yíng;ap dù;sf ěr;qi jī;ad nóng;pe chǎng;fn	10
 农村改革发展综合试验核心区	nóng;pe cūn;sf gǎi;nt gé;af fā;nt zhǎn;na zōng;xp hé;wg shì;ya yàn;cw hé;sy xīn;ny qū;aq	10
 普洱市江城哈尼族彝族自治县	pǔ;uo ěr;ib shì;ym jiāng;ia chéng;fd hā;kw ní;nx zú;yt yí;xg zú;yt zì;th zhì;ic xiàn;eg	10
 普洱市宁洱哈尼族彝族自治县	pǔ;uo ěr;ib shì;ym níng;ps ěr;ib hā;kw ní;nx zú;yt yí;xg zú;yt zì;th zhì;ic xiàn;eg	10

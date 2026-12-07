@@ -13,10 +13,18 @@ local T = {}
 
 ---@param env Env
 function T.init(env)
+    local translator =
+        assert(Component.TableTranslator(env.engine, env.engine.schema, "wanxiang_english", "table_translator"))
+    -- Skip learning committed candidates, leaving english_user_dict_appender as the only writer of user entries.
+    translator:set_memorize_callback(
+        ---@return boolean
+        function(_, _)
+            return true
+        end
+    )
+
     env.english_translator_state = {
-        translator = assert(
-            Component.TableTranslator(env.engine, env.engine.schema, "wanxiang_english", "table_translator")
-        ),
+        translator = translator,
     }
 end
 

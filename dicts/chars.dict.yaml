@@ -1,11 +1,11 @@
 # Rime dictionary
 # encoding: utf-8
 #
-# Original file: https://github.com/amzxyz/rime-wanxiang/blob/v18.1.8/dicts/zi.dict.yaml
+# Original file: https://github.com/amzxyz/rime-wanxiang/blob/v18.2.1/dicts/zi.dict.yaml
 # Copyright (c) amzxyz, licensed under CC BY 4.0.
 ---
 name: chars
-version: "18.1.8"
+version: "18.2.1"
 sort: by_weight
 ...
 啊	a;kb	759839
@@ -13027,6 +13027,7 @@ sort: by_weight
 𩙯	héng;	1
 𪏓	héng;rg	1
 𫰟	héng;	1
+噷	hm;ku	1
 红	hóng;xa	24527
 洪	hóng;ia	2948
 宏	hóng;pd	2653
@@ -14260,9 +14261,9 @@ sort: by_weight
 挥	huī;rp	2895
 灰	huī;do	2750
 辉	huī;iq	736
-恢	huī;nd	727
+悔	huǐ;nt	727
 徽	huī;tm	718
-悔	huǐ;nt	715
+恢	huī;nd	703
 慧	huì;dh	690
 绘	huì;xw	655
 毁	huǐ;va	622
@@ -14930,9 +14931,9 @@ sort: by_weight
 亟	jí;bk	313
 跻	jī;kh	298
 伎	jì;wf	297
-荠	jì;ay	277
+蓟	jì;aq	277
 畿	jī;xx	266
-蓟	jì;aq	255
+荠	jì;ay	255
 笈	jí;te	241
 骥	jì;cu	237
 稷	jì;tl	229
@@ -18531,6 +18532,7 @@ sort: by_weight
 懏	jùn;nw	38
 攈	jùn;ry	38
 銁	jūn;qq	38
+鋆	jūn;fq	35
 筠	jūn;tf	28
 陖	jùn;bc	23
 葰	jùn;aw	20
@@ -20541,6 +20543,7 @@ sort: by_weight
 累	lěi;lx	5143
 泪	lèi;ih	5040
 累	lèi;lx	4939
+嘞	lei;ka	2141
 蕾	lěi;af	1387
 垒	lěi;cc	894
 磊	lěi;dd	569
@@ -20573,7 +20576,6 @@ sort: by_weight
 蕌	lěi;aj	150
 勒	lēi;af	148
 擂	léi;rf	142
-嘞	lei;ka	141
 鑸	lěi;ql	136
 纇	lèi;ox	134
 櫑	léi;sl	134
@@ -22377,13 +22379,13 @@ sort: by_weight
 𫟀	líng;	1
 𫟑	líng;	1
 六	liù;uy	27707
-陆	liù;bf	5322
 刘	liú;yj	5215
 留	liú;qy	5110
 流	liú;iy	5100
 柳	liǔ;sq	2843
 浏	liú;iy	691
 瘤	liú;uq	656
+陆	liù;bf	646
 溜	liū;iq	623
 硫	liú;dy	590
 琉	liú;gy	583
@@ -26070,7 +26072,6 @@ sort: by_weight
 浽	něi;ie	1
 餧	něi;wp,wy	1
 㐻	nèi;wm	1
-㖏	nèi;kj	1
 㘨	nèi;fm	1
 㨅	nèi;ra	1
 㼏	něi;ev	1
@@ -26483,6 +26484,7 @@ sort: by_weight
 齧	niè;dh	113
 糱	niè;bt	97
 帇	niè;vm	92
+㖏	niè;kj	91
 躡	niè;kh	87
 囁	niè;kb	82
 顳	niè;bb	82
@@ -29952,12 +29954,12 @@ sort: by_weight
 擒	qín;rw	527
 芹	qín;ar	509
 禽	qín;wy	458
-嗪	qín;kd	445
+噙	qín;kw	445
 芩	qín;aw	426
 檎	qín;sw	408
 溱	qín;id	408
 衾	qīn;wy	393
-噙	qín;kw	380
+嗪	qín;kd	380
 揿	qìn;rq	374
 骎	qīn;cv	309
 吣	qìn;kn	302
@@ -38849,7 +38851,7 @@ sort: by_weight
 惜	xī;na	873
 析	xī;sr	842
 细	xì;xl	799
-嘻	xī;kf	771
+吸	xī;ke	771
 袭	xí;dx	753
 晰	xī;js	713
 稀	xī;tq	707
@@ -38859,7 +38861,7 @@ sort: by_weight
 夕	xī;qt	680
 熙	xī;ah	661
 膝	xī;es	655
-吸	xī;ke	647
+嘻	xī;kf	647
 牺	xī;tr	611
 媳	xí;vt	598
 隙	xì;bi	594
@@ -46268,13 +46270,13 @@ sort: by_weight
 元	yuán;fq	276319
 缘	yuán;xx	5513
 员	yuán;km	5402
+圆	yuán;lk	4388
 袁	yuán;fk	4286
 院	yuàn;bp	4071
 源	yuán;id	3867
 远	yuǎn;fq	3673
 园	yuán;lf	3489
 愿	yuàn;dr	3314
-圆	yuán;lk	1188
 媛	yuán;ve	1120
 援	yuán;re	747
 怨	yuàn;qb	742
@@ -48493,11 +48495,11 @@ sort: by_weight
 诤	zhèng;yq	400
 钲	zhēng;qg	379
 烝	zhēng;bi	347
-憕	zhèng;nw	321
 證	zhèng;yw	313
 箏	zhēng;te	308
 爭	zhēng;ev	307
 徴	zhēng;tm	305
+怔	zhèng;ng	303
 鄭	zhèng;us	291
 証	zhèng;yg	289
 掟	zhěng;rp	267
@@ -48513,7 +48515,7 @@ sort: by_weight
 撜	zhěng;rw	166
 凧	zhēng;mm	160
 氶	zhěng;bi	151
-怔	zhèng;ng	147
+憕	zhèng;nw	147
 錚	zhēng;qq	146
 篜	zhēng;tb	127
 崝	zhēng;mg	124
@@ -48659,11 +48661,11 @@ sort: by_weight
 秩	zhì;tr	625
 稚	zhì;tw	593
 蜘	zhī;jt	555
-挚	zhì;rv	552
+掷	zhì;ru	552
 侄	zhí;wg	532
 帜	zhì;mh	518
+挚	zhì;rv	502
 趾	zhǐ;kh	502
-掷	zhì;ru	502
 窒	zhì;pw	475
 酯	zhǐ;sg	394
 痔	zhì;uf	381
