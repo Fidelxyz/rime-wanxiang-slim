@@ -1,5 +1,16 @@
 ---Retrieve user-created phrases.
 ---
+---Dependencies:
+---  translators:
+---    - script_translator@user_dict_appender
+---
+---This translator (user_dict_translator) must be placed before script_translator@user_dict_appender in the translator
+---list.
+---Both translators share the user dictionary, and this translator leaves learning committed user phrases to
+---user_dict_appender. On commit, the memories of a user dictionary each commit the pending transaction and open a new
+---one in their creation order, and Backspace right after the commit reverts only the last one. Placed after this
+---translator, user_dict_appender opens the last transaction and learns in it, so Backspace reverts the learning.
+---
 ---@author Fidel Yin <fidel.yin@hotmail.com>
 
 ---@class UserDictTranslatorState
@@ -13,10 +24,18 @@ local T = {}
 
 ---@param env Env
 function T.init(env)
+    local translator =
+        assert(Component.ScriptTranslator(env.engine, env.engine.schema, "user_dict", "script_translator"))
+
+    -- A memory learns committed phrases of its own language, and this translator and user_dict_appender share the
+    -- language name of the user dictionary, so every committed user phrase would be learned twice, once by each.
+    -- Leave learning to user_dict_appender only, so that each commit is learned once in the last transaction.
+    translator:set_memorize_callback(function(_, _)
+        return false
+    end)
+
     env.user_dict_translator_state = {
-        translator = assert(
-            Component.ScriptTranslator(env.engine, env.engine.schema, "user_dict", "script_translator")
-        ),
+        translator = translator,
     }
 end
 
