@@ -1,11 +1,11 @@
 # Rime dictionary
 # encoding: utf-8
 #
-# Original file: https://github.com/amzxyz/rime-wanxiang/blob/v18.1.8/dicts/duoyin.dict.yaml
+# Original file: https://github.com/amzxyz/rime-wanxiang/blob/v18.2.1/dicts/duoyin.dict.yaml
 # Copyright (c) amzxyz, licensed under CC BY 4.0.
 ---
 name: polyphone
-version: "18.1.8"
+version: "18.2.1"
 sort: by_weight
 ...
 自己打的	zì;oi jǐ;vj dǎ;ua de;ui	80
@@ -25,10 +25,15 @@ sort: by_weight
 不落下	bú;cb là;ls xià;fy	100
 横行	héng;en háng;px	554
 转转	zhuǎn;yi zhuǎn;yi	100
+深得	shēn;ke dé;wk	3426
+在调	zài;ng tiáo;sd	411
+在调	zài;ng diào;sd	203
 转一转	zhuǎn;yi yì;fi zhuǎn;yi	39
 倒数	dào;jp shù;ph	1010
 省得	xǐng;yq de;wk	100
 不省得	bù;cb xǐng;yq de;wk	100
+赚我	zuàn;oc wǒ;tp	7
+赚他	zuàn;oc tā;je	10
 长住	zhǎng;pc zhù;jn	330
 行行	háng;px háng;px	300
 行子	xíng;px zǐ;hi	10
