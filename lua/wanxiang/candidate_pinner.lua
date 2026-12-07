@@ -189,7 +189,7 @@ function T.init(env)
     local translator =
         Component.ScriptTranslator(env.engine, env.engine.schema, "candidate_pinner", "script_translator")
     if translator then
-        -- Only the processor writes pinned entries; committing candidates must not add entries automatically.
+        -- Skip learning committed candidates, leaving the pinner processor as the only writer of pinned entries.
         translator:set_memorize_callback(
             ---@return boolean
             function(_, _)

@@ -2,7 +2,7 @@
 ---
 ---Dependencies:
 ---  filters:
----    - lua_filter@*utils.candidate_code_recorder*F
+---    - lua_filter@*wanxiang.candidate_code_recorder*F
 ---
 ---@author amzxyz
 ---@author Fidel Yin <fidel.yin@hotmail.com>
@@ -12,8 +12,10 @@
 
 ---@class AutoUserDictAppenderState
 ---@field memory Memory?
+---@field pending_entry DictEntry? Phrase created on the latest commit, waiting to be written.
 ---
 ---@field commit_notifier Connection?
+---@field update_notifier Connection?
 
 ---@diagnostic disable-next-line: duplicate-type
 ---@class Env
@@ -43,28 +45,19 @@ local function is_chinese_phrase(text)
     return true
 end
 
--- Phrase creation handler.
+---Create a phrase entry from the committed composition, if it is a new phrase.
 ---@param ctx Context
----@param env Env
-local function commit_handler(ctx, env)
-    local state = env.auto_user_dict_appender_state
-    assert(state)
-
-    if not state.memory then
-        return
-    end
-
+---@param config AutoUserDictAppenderConfig
+---@return DictEntry?
+local function make_phrase_entry(ctx, config)
     local commit_text = ctx:get_commit_text()
 
     local segments = ctx.composition:toSegmentation():get_segments()
     local segments_count = #segments
 
     if segments_count <= 1 or utf8.len(commit_text) <= 1 or not is_chinese_phrase(commit_text) then
-        return
+        return nil
     end
-
-    local config = env.auto_user_dict_appender_config
-    assert(config)
 
     ---@type string[]
     local codes = {}
@@ -75,7 +68,7 @@ local function commit_handler(ctx, env)
         local cand = seg and seg:get_selected_candidate()
         local code = cand and candidate_code_recorder.get(cand.text)
         if not code then
-            return
+            return nil
         end
 
         for part in code:gmatch(config.split_code_pattern) do
@@ -84,20 +77,51 @@ local function commit_handler(ctx, env)
         end
     end
     if codes_len == 0 then
-        return
+        return nil
     end
 
     -- Number of code pieces must equal the number of characters in commit_text.
     local total_chars = utf8.len(commit_text)
     if codes_len ~= total_chars then
-        return
+        return nil
     end
 
-    local code = table.concat(codes, " ")
-    local entry = utils.make_dict_entry(commit_text, code)
+    return utils.make_dict_entry(commit_text, table.concat(codes, " "))
+end
+
+---@param ctx Context
+---@param env Env
+local function commit_handler(ctx, env)
+    local config = env.auto_user_dict_appender_config
+    assert(config)
+    local state = env.auto_user_dict_appender_state
+    assert(state)
+
+    state.pending_entry = make_phrase_entry(ctx, config)
+end
+
+---Write the phrase created on commit.
+---
+---On commit, each memory of the shared user dictionary commits the pending transaction and opens a new one,
+---and Backspace right after the commit reverts only the last one. The update following the commit comes after
+---all memories have opened their transactions, so writing here lets Backspace revert the created phrase.
+---@param env Env
+local function update_handler(env)
+    local state = env.auto_user_dict_appender_state
+    assert(state)
+
+    local entry = state.pending_entry
+    if not entry then
+        return
+    end
+    state.pending_entry = nil
+
+    local memory = state.memory
+    assert(memory)
+
     local commits = 1
     local prefix = ""
-    if not state.memory:update_userdict(entry, commits, prefix) then
+    if not memory:update_userdict(entry, commits, prefix) then
         log.error(
             (
                 "auto_user_dict_appender: update_userdict failed: "
@@ -134,12 +158,17 @@ function P.init(env)
     local memory = nil
     ---@type Connection?
     local commit_notifier = nil
+    ---@type Connection?
+    local update_notifier = nil
 
     if enabled then
         candidate_code_recorder.enable()
         memory = Memory(env.engine, env.engine.schema, "user_dict_appender")
         commit_notifier = context.commit_notifier:connect(function(ctx)
             commit_handler(ctx, env)
+        end)
+        update_notifier = context.update_notifier:connect(function(_)
+            update_handler(env)
         end)
     end
 
@@ -149,7 +178,9 @@ function P.init(env)
 
     env.auto_user_dict_appender_state = {
         memory = memory,
+        pending_entry = nil,
         commit_notifier = commit_notifier,
+        update_notifier = update_notifier,
     }
 end
 
@@ -164,6 +195,10 @@ function P.fini(env)
 
     if env.auto_user_dict_appender_state.commit_notifier then
         env.auto_user_dict_appender_state.commit_notifier:disconnect()
+    end
+
+    if env.auto_user_dict_appender_state.update_notifier then
+        env.auto_user_dict_appender_state.update_notifier:disconnect()
     end
 
     env.auto_user_dict_appender_config = nil
