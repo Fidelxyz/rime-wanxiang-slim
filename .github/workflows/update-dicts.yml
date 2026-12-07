@@ -126,11 +126,14 @@ jobs:
           persist-credentials: true
 
       - name: Checkout ESDB
-        id: esdb
         uses: actions/checkout@v7
         with:
           repository: en-wl/wordlist
           path: esdb
+
+      - name: Get ESDB short commit
+        id: esdb-commit
+        run: echo "commit=$(git -C esdb rev-parse --short HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Build ESDB database
         run: make -C esdb
@@ -146,7 +149,7 @@ jobs:
       - uses: stefanzweifel/git-auto-commit-action@v7
         with:
           repository: ${{ github.event.repository.name }}
-          commit_message: "chore(dicts): Update English dictionary to ESDB ${{ steps.esdb.outputs.commit }}"
+          commit_message: "chore(dicts): Update English dictionary to ESDB ${{ steps.esdb-commit.outputs.commit }}"
           commit_author: "github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>"
 
   sync-release-pr:
