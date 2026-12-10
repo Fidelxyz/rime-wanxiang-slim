@@ -83,3 +83,22 @@ patch:
 ### 扩展词库数据
 
 可前往上游 [rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data/releases/tag/dict-nightly) 仓库获取扩展词库，通过上述方式按需开启。
+
+### 为词库添加辅助码 <Badge type="tip" text="仅 Pro" />
+
+进阶版（Pro）的词库需携带辅助码。若自定义词库编码仅含拼音，可使用本仓库的脚本 `scripts/add_dict_aux_code.py` 添加辅助码。
+
+1. 克隆本仓库。
+
+   ```shell
+   git clone https://github.com/Fidelxyz/rime-wanxiang-slim.git --depth 1
+   cd rime-wanxiang-slim
+   ```
+
+2. 运行脚本。
+
+   ```shell
+   python3 scripts/add_dict_aux_code.py your_user_dict.dict.yaml -s flypy -o your_user_dict_flypy.dict.yaml
+   ```
+
+   使用 `-s` 或 `--schema` 指定辅助码方案，`-o` 或 `--output` 指定输出词库文件。

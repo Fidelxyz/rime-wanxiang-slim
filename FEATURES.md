@@ -12,7 +12,8 @@
 
 - `wanxiang_pro.schema.yaml`：辅助码 speller 配置
 - `wanxiang_algebra.yaml`：`pro/直接辅助`、`pro/间接辅助` 转写规则，`小鹤双拼提权`、`自然码提权` 四码字提权规则
-- `scripts/generate_pro_dicts.py`：依据 `data/aux_code.csv` 生成携带辅助码的 PRO 词库
+- `scripts/add_dict_aux_code.py`：依据 `data/aux_code.csv` 为词库添加辅助码，可单独为任意词库运行
+- `scripts/generate_pro_dicts.py`：调用 `add_dict_aux_code.py` 生成携带辅助码的 PRO 词库
 
 #### 声调输入
 
