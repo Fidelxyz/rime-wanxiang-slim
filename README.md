@@ -188,3 +188,7 @@
 **候选词部分上屏**：<kbd>Ctrl</kbd> + 数字键上屏首选前 N 字，并保留后续编码。
 
 **版本显示**：输入 `/version` 显示输入方案及 Rime 版本信息。
+
+## 相关项目
+
+[rime-genshin-dict](https://github.com/Fidelxyz/rime-genshin-dict)：原神词库

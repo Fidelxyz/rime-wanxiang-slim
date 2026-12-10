@@ -100,6 +100,12 @@ patch:
 
 可前往上游 [rime-wanxiang-data](https://github.com/amzxyz/rime-wanxiang-data/releases/tag/dict-nightly) 仓库获取扩展词库，通过上述方式按需开启。
 
+::: tip 扩展词库推荐
+
+[rime-genshin-dict](https://github.com/Fidelxyz/rime-genshin-dict)：原神词库
+
+:::
+
 ### 为词库添加辅助码 <Badge type="tip" text="仅 Pro" />
 
 进阶版（Pro）的词库需携带辅助码。若自定义词库编码仅含拼音，可使用本仓库的脚本 `scripts/add_dict_aux_code.py` 添加辅助码。
