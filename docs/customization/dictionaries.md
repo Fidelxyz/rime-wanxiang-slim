@@ -50,17 +50,33 @@ patch:
 
 为避免更新时修改被覆盖，不建议直接修改方案的词库文件，而是创建新的自定义词库文件，通过以下其中一种方式添加用户词库。
 
+::: warning
+
+若[使用交互式安装器更新方案](/getting-started/installation#通过交互式安装器安装)，需注意：
+
+- 自定义词库文件**不能**放入方案原有的子文件夹（如 `dicts`）中；
+- 自定义词库文件放在用户目录根目录下时，文件名**不能**以 `wanxiang_` 开头。
+
+否则，自定义词库文件会被更新程序覆盖。
+
+:::
+
 ### 方法一：追加新词库
 
 该方法适用于**仅追加新词库**的情形。
 
-新建词库文件 `your_user_dict.dict.yaml`，并在方案自定义文件 `custom.yaml` 中 `translator/packs` 项下引入新的词典：
+在 **[Rime 用户目录](https://github.com/rime/home/wiki/UserData)根目录**下新建词库文件 `your_user_dict.dict.yaml`，并在方案自定义文件 `custom.yaml` 中 `translator/packs` 项下引入新的词典：
 
 ```yaml
 patch:
   translator/packs/+:
     - your_user_dict
 ```
+
+追加的自定义词库文件须满足以下要求：
+
+- 词库文件位于**用户目录根目录**下，且头部的 **`name` 字段**须与文件名（不含 `.dict.yaml`）一致。子文件夹中的词库可由根目录下的自定义词库文件通过 `import_tables` 引入，再将该文件追加到 `translator/packs`。
+- 词库编码仅由**方案词库中已有的音节**组成。含有其他音节的词条会在部署时被丢弃，此时请改用方法二。
 
 ### 方法二：修改方案引用词库
 
