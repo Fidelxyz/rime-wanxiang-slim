@@ -1,5 +1,17 @@
 # 更新日志
 
+## [1.4.0-beta.1](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.2...v1.4.0-beta.1) (2026-12-26)
+
+
+### 新增功能
+
+* **scripts:** add script to add auxiliary codes to any dictionary ([7db6202](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/7db6202bda24fd38a70adc217e16b54924a796a7))
+
+
+### 杂项
+
+* **deps:** update dependencies for docs site ([e8465f4](https://github.com/Fidelxyz/rime-wanxiang-slim/commit/e8465f4569c92e4aaf15f8b58e2d9a6cedb6df9d))
+
 ## [1.3.2](https://github.com/Fidelxyz/rime-wanxiang-slim/compare/v1.3.1...v1.3.2) (2026-12-07)
 
 
