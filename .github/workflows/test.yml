@@ -24,14 +24,16 @@ permissions:
 jobs:
   test:
     runs-on: ubuntu-latest
+    # Mira's latest binaries are built on debian:testing with its newest glibc,
+    # so libc6 is upgraded below in case the image lags behind the repository.
+    container: debian:testing
     if: ${{ !startsWith(github.head_ref, 'release-please--') && !startsWith(github.event.head_commit.message, 'release') }}
 
     steps:
-      - uses: actions/checkout@v7
+      - name: Install dependencies
+        run: apt-get update && apt-get install -y --no-install-recommends ca-certificates git libc6 python3 rsync
 
-      - uses: actions/setup-python@v6
-        with:
-          python-version: "3.x"
+      - uses: actions/checkout@v7
 
       - name: Download Mira
         uses: robinraju/release-downloader@v1
@@ -52,7 +54,7 @@ jobs:
       - name: Run tests
         id: run-tests
         working-directory: tests
-        run: python mira_report.py ./mira wanxiang.test.yaml wanxiang_pro.test.yaml wanxiang_reverse.test.yaml --report-dir reports
+        run: python3 mira_report.py ./mira wanxiang.test.yaml wanxiang_pro.test.yaml wanxiang_reverse.test.yaml --report-dir reports
 
       - uses: ctrf-io/github-test-reporter@v1
         if: ${{ !cancelled() }}
