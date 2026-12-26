@@ -8,6 +8,8 @@ on:
       - stable
     paths:
       - '**'
+      - '!package.json'
+      - '!pnpm-lock.yaml'
       - '!docs/**'
       - '!**/*.md'
       - '!install.*'
